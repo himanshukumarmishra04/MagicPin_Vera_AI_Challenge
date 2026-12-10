@@ -1,0 +1,1 @@
+# MagicPin_Vera_AI_Challenge
