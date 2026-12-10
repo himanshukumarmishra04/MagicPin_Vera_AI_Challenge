@@ -7,7 +7,7 @@ Deterministic Express.js implementation of Vera's 4-context merchant & customer 
 ```bash
 npm install
 cp .env.example .env
-# Set LLM_API_KEY (or leave blank to run with deterministic grounded rules)
+Set LLM_API_KEY
 npm start
 ```
 
